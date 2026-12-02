@@ -1,6 +1,6 @@
 pkgbase = 86box-roms-git
 	pkgdesc = ROMs for the 86Box emulator
-	pkgver = 7.0.pre2.r23.g76820e1
+	pkgver = 7.0.pre2.r33.g7d78da8
 	pkgrel = 1
 	url = https://github.com/86Box/roms
 	arch = any
