@@ -1,6 +1,6 @@
 # Maintainer: MS-DOS Manfred
 pkgname=86box-roms-git
-pkgver=7.0.pre2.r43.g45ec575
+pkgver=7.0.pre2.r47.gee4ba30
 pkgrel=1
 pkgdesc='ROMs for the 86Box emulator'
 arch=('any')
